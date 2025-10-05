@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Tailored Suits</title>
+    <style>
+        body {
+            font-family: "Georgia", serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+        h1 span {
+            color: gold;
+        }
+        main {
+            padding: 30px;
+            background-color: white;
+            margin: 20px auto;
+            max-width: 1000px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #222;
+            color: white;
+        }
+        caption {
+            caption-side: top;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+        a {
+            color: #c19d53;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .highlight {
+            background-color: yellow;
+        }
+        form {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        input, select, textarea {
+            width: 100%;
+            margin: 8px 0;
+            padding: 8px;
+        }
+        button {
+            background-color: #c19d53;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #a37d3c;
+        }
+        footer {
+            background-color: #1a1a1a;
+            color: #aaa;
+            text-align: center;
+            padding: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><span>The Art</span> of Tailored Suits</h1>
+    <p><em>"Elegance is not standing out, but being remembered."</em></p>
+</header>
+
+<main>
+    <h2>Introduction</h2>
+    <p>
+        A <b>tailored suit</b> is more than just clothing. It is a statement of <u>style</u>, <i>confidence</i>, and <i>personality</i>.
+        Each piece is crafted to perfection, ensuring the perfect <b>fit</b> and <b>finish</b>. 
+        The art of tailoring dates back to centuries, representing refinement and craftsmanship.
+    </p>
+
+    <h3>Types of Suits</h3>
+    <ul>
+        <li>Single-Breasted Suit
+            <ul>
+                <li>Classic notch lapel</li>
+                <li>Two or three buttons</li>
+            </ul>
+        </li>
+        <li>Double-Breasted Suit</li>
+        <li>Tuxedo (for formal occasions)</li>
+    </ul>
+
+    <h3>Steps in Tailoring</h3>
+    <ol>
+        <li>Measurement</li>
+        <li>Fabric Selection</li>
+        <li>Cutting & Stitching</li>
+        <li>Final Fitting</li>
+    </ol>
+
+    <h3>Fabric Comparison Table</h3>
+    <table>
+        <caption>Popular Suit Fabrics</caption>
+        <tr>
+            <th rowspan="2">Fabric</th>
+            <th colspan="2">Characteristics</th>
+        </tr>
+        <tr>
+            <th>Texture</th>
+            <th>Best For</th>
+        </tr>
+        <tr>
+            <td>Wool</td>
+            <td>Soft and breathable</td>
+            <td>All seasons</td>
+        </tr>
+        <tr>
+            <td>Linen</td>
+            <td>Light and airy</td>
+            <td>Summer wear</td>
+        </tr>
+        <tr>
+            <td>Cotton</td>
+            <td>Smooth, casual look</td>
+            <td>Everyday wear</td>
+        </tr>
+    </table>
+
+    <h3>Gallery</h3>
+    <p>Here’s a look at our finest work:</p>
+    <a href="https://www.suitsupply.com" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/70/Mens_suits.jpg" alt="Tailored Suits" width="400">
+    </a>
+    <p>Click the image to explore more!</p>
+
+    <h3>Multimedia</h3>
+    <p>Listen to the rhythm of craftsmanship:</p>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <p>Watch the tailoring process in action:</p>
+    <video width="400" controls>
+        <source src="lab task.mov" type="video/mp4">
+    </video>
+
+    <h3>Get Your Custom Suit</h3>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label>Suit Type:</label>
+        <input type="radio" name="type" value="classic"> Classic
+        <input type="radio" name="type" value="modern"> Modern
+
+        <label>Extras:</label>
+        <input type="checkbox" value="vest"> Waistcoat
+        <input type="checkbox" value="tie"> Matching Tie
+
+        <label for="fabric">Preferred Fabric:</label>
+        <select id="fabric">
+            <option>Wool</option>
+            <option>Linen</option>
+            <option>Cotton</option>
+            <option>Velvet</option>
+        </select>
+
+        <label for="comments">Special Instructions:</label>
+        <textarea id="comments" rows="4" placeholder="Write here..."></textarea>
+
+        <button type="submit">Submit Order</button>
+    </form>
+
+    <p>For inquiries, email us at <a href="mailto:info@tailoredsuits.com">info@tailoredsuits.com</a></p>
+</main>
+
+<footer>
+    <p>&copy; 2025 The Art of Tailored Suits. Crafted with precision and passion.</p>
+</footer>
+
+</body>
+</html>
